@@ -14,4 +14,5 @@ If the sum of surplus list is larger than zero or equal zero, we say that we can
 Now we start with index 0, and in the station p we get sum surplus<0, then we restart at station p+1, and in the station q the sum surplus<0, so we restart at station q+1...Finally, in the station k, we can start from it to the end station(index size-1), then we can define k is the start station index.  
 
 The proof is: we define the surplus sum of failed travel as sum1,sum2,...,sumn, they are all below zero. And s[k]+...+s[size-1]=sumk>=0. sum2+...+sumn<0, sum1+sum2+...+sumn+sumk>=0, so sumk+sum1>=0 and we can start from k to p. By parity of reasoning, it's easy to prove that we can start from k to travel the circus once via k->0->p->q->....->k.  
-This solution's time complexity is O(n).
+This solution's time complexity is O(n).  
+3. We can use dynamic programming to solve this problem. It will be discussed later.
