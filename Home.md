@@ -6,4 +6,4 @@ When you write the solution report, place order the following rule:
 2.In the report's content, firstly, you should give the **Description** of this problem.  
 3.Then you can give the solution for the problem.
 
-I wish this will help you to imporve your coding and algorithm ability. Now write your own solution report quickly!
+I wish this will help you to imporve your programming and algorithm analysis ability. Now write your own solution report quickly!
